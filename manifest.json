@@ -1,0 +1,15 @@
+{
+  "name": "Suzuki GSX-8S Telemetry",
+  "short_name": "GSX-8S",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0066CC",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1986/1986937.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
